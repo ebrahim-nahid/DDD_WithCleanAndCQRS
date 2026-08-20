@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DDD_WithCleanAndCQRS.Aggregate/DDD_WithCleanAndCQRS.Aggregate.csproj" />
+  <Project Path="DDD_WithCleanAndCQRS.DTOs/DDD_WithCleanAndCQRS.DTOs.csproj" />
+  <Project Path="DDD_WithCleanAndCQRS.Handler/DDD_WithCleanAndCQRS.Handler.csproj" />
+  <Project Path="DDD_WithCleanAndCQRS.Repository/DDD_WithCleanAndCQRS.Repository.csproj" />
+  <Project Path="DDD_WithCleanAndCQRS/DDD_WithCleanAndCQRS.API.csproj" />
+</Solution>
