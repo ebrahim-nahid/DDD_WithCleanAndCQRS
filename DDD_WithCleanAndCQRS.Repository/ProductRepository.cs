@@ -37,4 +37,10 @@ public class ProductRepository : IProductRepository
         await _context.SaveChangesAsync(cancellationToken);
         return product;
     }
+
+    public async Task<IQueryable<Product>> GetAllAsync()
+    {
+        var result = _context.Products.AsQueryable();
+        return result;
+    }
 }
