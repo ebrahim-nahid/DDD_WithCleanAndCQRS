@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/NewTest/">
+    <Project Path="NewTest/NewTest/NewTest.csproj" Id="527e4dfa-b8ba-4116-a82f-eac3c40b9173" />
+  </Folder>
   <Folder Name="/Test/">
     <Project Path="Test/Test.csproj" Id="a7366eea-9ade-441b-89ae-9b832166b543" />
   </Folder>
